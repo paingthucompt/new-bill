@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "Payout Invoicing",
+    "subtitle": "Streamline multi-client payouts with automated invoicing"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "clients": "Clients",
+    "payouts": "Payouts",
+    "rates": "Exchange Rates",
+    "invoices": "Invoices",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "login": "Sign in",
+    "invalid": "Invalid credentials"
+  }
+}
